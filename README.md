@@ -14,7 +14,7 @@ To write a C Program to find area of rectangle using pointer.
 ## OUTPUT
 		       	
 
-
+ 
 ## RESULT
 Thus the program to find area of rectangle using pointer has been executed successfully
  
